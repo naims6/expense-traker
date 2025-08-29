@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exoense Tracker</title>
+    <!-- css link -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- tailwind css link -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- js Link -->
+    <script src="./main.js" defer></script>
+  </head>
+  <body class="bg-[#F0EAE1]">
+    <main class="w-full max-w-[450px] mx-auto bg-gray-100 min-h-screen">
+      <div class="bg-purple-700 py-5 text-center">
+        <h1 class="text-2xl text-white font-bold uppercase">
+          Expencify - Expense Traker
+        </h1>
+      </div>
+
+      <div class="mx-5 mt-4 mb-5">
+        <h1 class="text-base font-medium">YOUR BALANCE</h1>
+        <h1 class="text-4xl font-medium">
+          $ <span class="main-balance">0.00</span>
+        </h1>
+      </div>
+
+      <div class="flex justify-between bg-white py-5 shadow-md mx-5 rounded-md">
+        <div class="w-1/2 text-center border-r border-gray-500/50">
+          <h1 class="text-xl font-medium">INCOME</h1>
+          <p class="text-xl mt-2 text-green-500">
+            $ <span class="income-balance">0.00</span>
+          </p>
+        </div>
+        <div class="w-1/2 text-center">
+          <h1 class="text-xl font-medium">EXPENSE</h1>
+          <p class="text-xl mt-2 text-red-500">
+            $ <span class="expense-balance">0.00</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="mt-6 mx-5">
+        <h1 class="text-2xl border-b border-gray-500/50 pb-2 mb-3">
+          Add New Transaction
+        </h1>
+
+        <form action="">
+          <label for="name">
+            <h2 class="text-xl">Name</h2>
+            <input
+              id="name"
+              type="text"
+              class="bg-white rounded-md py-4 my-3 w-full px-3"
+              placeholder="write your expense"
+            />
+          </label>
+          <label for="number">
+            <h2 class="text-xl">Number</h2>
+            <input
+              id="number"
+              type="number"
+              class="bg-white rounded-md py-4 my-3 w-full px-3"
+              placeholder="Enter Ammount"
+            />
+          </label>
+
+          <button
+            type="button"
+            class="add-transaction bg-purple-700 text-white rounded-md text-xl w-full cursor-pointer py-4 px-3 mt-5"
+          >
+            Add Transaction
+          </button>
+        </form>
+      </div>
+
+      <div id="history" class="mx-5 mt-5">
+        <h1 class="border-b border-gray-400/70 text-xl pb-2">History</h1>
+        <div class="mt-4">
+          <ul class="history-container space-y-2.5">
+            <!-- <li
+              class="flex justify-between items-center bg-white border-r-4 border-green-500 shadow-md py-4 px-2 rounded-md"
+            >
+              <span class="text-xl text-gray-500">Salary</span>
+              <span class="text-xl text-gray-500">+2000</span>
+            </li> -->
+          </ul>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
